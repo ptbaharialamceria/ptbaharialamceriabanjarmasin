@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Bahari Alam Ceria - Pertambangan & Terminal Khusus Batubara</title>
+    <!-- Favicon Logo Resmi PT. Bahari Alam Ceria -->
+    <link rel="icon" type="image/jpeg" href="ptbaharialamceria.jpg">
+    <link rel="shortcut icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23ffffff' stroke='%23000000' stroke-width='5'/%3E%3Ccircle cx='100' cy='100' r='62' fill='none' stroke='%23000000' stroke-width='3'/%3E%3Cpath d='M100 48 V146 M72 74 H128 M58 118 C58 148, 142 148, 142 118 M50 124 L58 114 L68 122 M150 124 L142 114 L132 122' fill='none' stroke='%23dc2626' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='100' cy='46' r='8' fill='none' stroke='%23dc2626' stroke-width='5'/%3E%3C/svg%3E">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#0f294a',
+                            900: '#09192f',
+                        },
+                        amber: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0f294a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1e3a8a;
+        }
+        .tab-active {
+            border-bottom: 3px solid #d97706;
+            color: #0f294a;
+            font-weight: 700;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-navy-900 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-4">
+                <span><i class="fas fa-map-marker-alt text-amber-500 mr-1"></i> Kantor Pusat: Banjarmasin Utara | Site: Desa Satui Barat, Tanah Bumbu</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span><i class="fas fa-certificate text-amber-500 mr-1"></i> Terminal Khusus Batubara & Pertambangan</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Brand -->
+                <a href="#beranda" class="flex items-center space-x-3 group">
+                    <!-- Logo Resmi PT. Bahari Alam Ceria (ptbaharialamceria.jpg + SVG Fallback Identik) -->
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden bg-white shadow-sm group-hover:scale-105 transition-transform flex items-center justify-center shrink-0">
+                        <img src="ptbaharialamceria.jpg" alt="Logo PT. Bahari Alam Ceria Banjarmasin" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <svg viewBox="0 0 200 200" class="w-full h-full hidden">
+                            <defs>
+                                <path id="navTopArc" d="M 24,100 A 76,76 0 1,1 176,100" />
+                                <path id="navBottomArc" d="M 22,102 A 78,78 0 0,0 178,102" />
+                            </defs>
+                            <circle cx="100" cy="100" r="95" fill="#ffffff" stroke="#000000" stroke-width="5"/>
+                            <circle cx="100" cy="100" r="61" fill="none" stroke="#000000" stroke-width="3"/>
+                            <text fill="#1e1b7a" font-family="Arial, sans-serif" font-weight="900" font-size="18.5" letter-spacing="1.2">
+                                <textPath href="#navTopArc" startOffset="50%" text-anchor="middle">PT. BAHARI ALAM CERIA</textPath>
+                            </text>
+                            <text fill="#1e1b7a" font-family="Arial, sans-serif" font-weight="900" font-size="17" letter-spacing="1.5">
+                                <textPath href="#navBottomArc" startOffset="50%" text-anchor="middle">★ BANJAR MASIN ★</textPath>
+                            </text>
+                            <!-- Jangkar Merah Berlilit Tali -->
+                            <circle cx="100" cy="48" r="8" fill="none" stroke="#dc2626" stroke-width="5"/>
+                            <path d="M100 56 V144 M72 74 H128 M58 116 C58 148, 142 148, 142 116" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+                            <polygon points="50,124 58,110 68,122" fill="#dc2626"/>
+                            <polygon points="150,124 142,110 132,122" fill="#dc2626"/>
+                            <path d="M92 56 C86 64, 114 70, 106 82 C98 92, 86 98, 94 112 C102 124, 90 134, 86 144" fill="none" stroke="#fca5a5" stroke-width="3.5" stroke-linecap="round"/>
+                            <path d="M92 56 C86 64, 114 70, 106 82 C98 92, 86 98, 94 112 C102 124, 90 134, 86 144" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-base sm:text-lg font-extrabold text-navy-900 tracking-tight leading-none">PT. BAHARI ALAM CERIA</span>
+                        <span class="block text-[11px] sm:text-xs font-semibold text-amber-600 tracking-wider mt-1">BANJARMASIN • KALIMANTAN SELATAN</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden xl:flex space-x-1 text-xs font-semibold text-slate-700">
+                    <a href="#struktur" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">1. Struktur & Org</a>
+                    <a href="#ukl-upl" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">2. UKL-UPL</a>
+                    <a href="#tata-kerja" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">3. Pola & Tata Kerja</a>
+                    <a href="#peralatan" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">4. Peralatan</a>
+                    <a href="#kerjasama" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">5. Kerjasama</a>
+                    <a href="#legalitas" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">6. Legalitas</a>
+                    <a href="#dokumentasi" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">7. Dokumentasi</a>
+                    <a href="#pengolahan" class="px-2.5 py-2 rounded-lg hover:bg-slate-100 hover:text-navy-900 transition">8. Pengolahan</a>
+                    <a href="#stockpile" class="px-2.5 py-2 rounded-lg bg-amber-500 text-white hover:bg-amber-600 transition shadow-sm">9. Stockpile Maps</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="xl:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="p-3 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#struktur" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">1. Struktur dan Organisasi</a>
+            <a href="#ukl-upl" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">2. UKL-UPL</a>
+            <a href="#tata-kerja" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">3. Pola dan Tata Kerja</a>
+            <a href="#peralatan" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">4. Peralatan</a>
+            <a href="#kerjasama" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">5. Kerjasama</a>
+            <a href="#legalitas" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">6. Legalitas</a>
+            <a href="#dokumentasi" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">7. Dokumentasi</a>
+            <a href="#pengolahan" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">8. Pengolahan Batubara</a>
+            <a href="#stockpile" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-bold text-amber-600 bg-amber-50">9. Stockpile Google Maps</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative bg-navy-900 text-white overflow-hidden">
+        <!-- Decorative Background Pattern & Logo Watermark -->
+        <div class="absolute inset-0 opacity-20 pointer-events-none">
+            <svg class="w-full h-full" viewBox="0 0 1440 600" fill="none">
+                <path d="M0 450L240 380L480 420L720 310L960 360L1200 250L1440 320V600H0V450Z" fill="#f59e0b"/>
+                <circle cx="1200" cy="150" r="200" fill="#3b82f6" filter="blur(80px)"/>
+            </svg>
+        </div>
+        <div class="hidden lg:block absolute right-10 top-1/2 -translate-y-1/2 w-80 h-80 opacity-10 pointer-events-none">
+            <img src="ptbaharialamceria.jpg" alt="" class="w-full h-full object-contain rounded-full" onerror="this.style.display='none'">
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center px-3 py-1.5 rounded-full bg-amber-500/20 border border-amber-500/30 text-amber-400 text-xs font-semibold tracking-wide">
+                        <img src="ptbaharialamceria.jpg" alt="Logo BAC" class="w-5 h-5 rounded-full object-contain bg-white mr-2" onerror="this.style.display='none'">
+                        TERMINAL KHUSUS & PERTAMBANGAN BATUBARA
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                        Solusi Terintegrasi Pertambangan & Jasa Kepelabuhanan Batubara
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        PT. Bahari Alam Ceria berkomitmen menjalankan operasional pertambangan, pengolahan batubara berstandar tinggi, serta layanan Terminal Khusus untuk kepentingan umum di Desa Satui Barat, Kabupaten Tanah Bumbu, Kalimantan Selatan.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#struktur" class="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy-900 font-bold text-sm transition shadow-lg shadow-amber-500/20">
+                            Eksplorasi Profil & SOP <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#stockpile" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm transition">
+                            <i class="fas fa-map-marked-alt mr-2 text-amber-400"></i> Lokasi Stockpile Satui
+                        </a>
+                    </div>
+                </div>
+                <!-- Quick Stats Cards -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 p-5 rounded-2xl">
+                        <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center mb-3">
+                            <i class="fas fa-industry text-lg"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-white">1.200 Tph</div>
+                        <div class="text-xs text-slate-300 mt-1">Kapasitas Produk Olahan (≤ 50 mm)</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 p-5 rounded-2xl">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-3">
+                            <i class="fas fa-leaf text-lg"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-white">8 Aspek</div>
+                        <div class="text-xs text-slate-300 mt-1">Pemantauan & Pengelolaan UKL-UPL</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 p-5 rounded-2xl">
+                        <div class="w-10 h-10 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center mb-3">
+                            <i class="fas fa-ship text-lg"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-white">FOB Barge/MV</div>
+                        <div class="text-xs text-slate-300 mt-1">Skema Distribusi & Transshipment</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 p-5 rounded-2xl">
+                        <div class="w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center mb-3">
+                            <i class="fas fa-check-double text-lg"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-white">97,5%</div>
+                        <div class="text-xs text-slate-300 mt-1">Recovery Preparasi Batubara</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 1. STRUKTUR DAN ORGANISASI -->
+    <!-- ===================================================================== -->
+    <section id="struktur" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Menu 01</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Struktur Organisasi & Alur Sistem Kerja</h2>
+                <p class="text-slate-600 mt-2 max-w-3xl">Hierarki manajemen lapangan, skema distribusi pemasaran batubara (L/C & FOB), metodologi perencanaan tambang, serta alur distribusi dari kuari hingga kapal induk.</p>
+            </div>
+
+            <!-- Interactive Sub-Tabs for Section 1 -->
+            <div class="flex overflow-x-auto border-b border-slate-200 mb-8 space-x-6 no-scrollbar">
+                <button onclick="switchStrukturTab('tab-org')" id="btn-tab-org" class="struktur-tab tab-active pb-3 text-sm whitespace-nowrap transition">
+                    1A. Struktur Organisasi Tambang
+                </button>
+                <button onclick="switchStrukturTab('tab-market')" id="btn-tab-market" class="struktur-tab pb-3 text-sm text-slate-500 hover:text-navy-900 whitespace-nowrap transition">
+                    1B. Skema Pasar & L/C (Market Coal Distribution)
+                </button>
+                <button onclick="switchStrukturTab('tab-metodologi')" id="btn-tab-metodologi" class="struktur-tab pb-3 text-sm text-slate-500 hover:text-navy-900 whitespace-nowrap transition">
+                    1C. Metodologi & Perencanaan Tambang
+                </button>
+                <button onclick="switchStrukturTab('tab-distribusi')" id="btn-tab-distribusi" class="struktur-tab pb-3 text-sm text-slate-500 hover:text-navy-900 whitespace-nowrap transition">
+                    1E. Skema Distribusi Batubara (Quarry to Vessel)
+                </button>
+            </div>
+
+            <!-- TAB 1A: STRUKTUR ORGANISASI PERTAMBANGAN -->
+            <div id="tab-org" class="struktur-content space-y-8">
+                <!-- Visual Org Chart -->
+                <div class="bg-gradient-to-b from-sky-50 to-slate-100 p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-inner">
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-white shadow-sm overflow-hidden flex items-center justify-center shrink-0">
+                            <img src="ptbaharialamceria.jpg" alt="Logo PT. Bahari Alam Ceria" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <svg viewBox="0 0 200 200" class="w-full h-full hidden">
+                                <circle cx="100" cy="100" r="95" fill="#ffffff" stroke="#000000" stroke-width="6"/>
+                                <circle cx="100" cy="100" r="61" fill="none" stroke="#000000" stroke-width="3"/>
+                                <path d="M100 52 V144 M72 74 H128 M58 116 C58 148, 142 148, 142 116" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+                                <circle cx="100" cy="48" r="8" fill="none" stroke="#dc2626" stroke-width="5"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-center font-bold text-navy-900 text-lg">STRUCTURE MINING ORGANIZATION — PT. BAHARI ALAM CERIA</h3>
+                    </div>
+                    
+                    <div class="flex flex-col items-center">
+                        <!-- Level 1: Site Manager -->
+                        <div class="bg-white border-2 border-red-600 text-red-700 font-bold px-8 py-3 rounded-xl shadow-md text-center w-64">
+                            Site Manager
+                            <span class="block text-[11px] font-normal text-slate-500">Pimpinan Tertinggi Operasional Site</span>
+                        </div>
+
+                        <!-- Connector + Staff Function -->
+                        <div class="relative w-full max-w-2xl flex flex-col items-center my-2">
+                            <div class="h-8 w-0.5 bg-red-600"></div>
+                            <!-- Staff Box to the right on desktop -->
+                            <div class="md:absolute md:right-0 md:top-2 my-2 md:my-0 bg-white border-2 border-red-600 text-red-700 font-semibold px-5 py-2.5 rounded-xl shadow-sm text-center w-64">
+                                Admin & Acct / Safety Officer
+                                <span class="block text-[11px] font-normal text-slate-500">Fungsi Pendukung, Keuangan & K3</span>
+                            </div>
+                            <div class="h-6 w-0.5 bg-red-600 hidden md:block"></div>
+                        </div>
+
+                        <!-- Level 2: Supervisor Mining -->
+                        <div class="bg-white border-2 border-red-600 text-red-700 font-bold px-8 py-3 rounded-xl shadow-md text-center w-64">
+                            Supervisor Mining
+                            <span class="block text-[11px] font-normal text-slate-500">Pengawasan Operasional Lapangan</span>
+                        </div>
+
+                        <!-- Vertical Line to Horizontal Branch -->
+                        <div class="h-6 w-0.5 bg-red-600"></div>
+                        <div class="w-full max-w-4xl border-t-2 border-red-600"></div>
+
+                        <!-- Level 3: 3 Divisions -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl pt-4">
+                            <!-- Divisi Logistic -->
+                            <div class="flex flex-col items-center">
+                                <div class="bg-navy-900 text-white font-bold px-6 py-2.5 rounded-xl shadow text-center w-full">
+                                    Divisi Logistic
+                                </div>
+                                <div class="h-4 w-0.5 bg-red-600"></div>
+                                <div class="bg-white border border-red-500 text-slate-800 font-semibold px-4 py-2.5 rounded-lg shadow-sm text-center w-full">
+                                    Spare-Part
+                                    <span class="block text-xs font-normal text-slate-500 mt-0.5">Manajemen & distribusi suku cadang alat berat</span>
+                                </div>
+                            </div>
+
+                            <!-- Divisi Operator Equipment -->
+                            <div class="flex flex-col items-center">
+                                <div class="bg-navy-900 text-white font-bold px-6 py-2.5 rounded-xl shadow text-center w-full">
+                                    Divisi Operator Equipment
+                                </div>
+                                <div class="h-4 w-0.5 bg-red-600"></div>
+                                <div class="space-y-2.5 w-full">
+                                    <div class="bg-white border border-red-500 text-slate-800 font-semibold px-4 py-2 rounded-lg shadow-sm text-center">
+                                        Fuelman
+                                        <span class="block text-xs font-normal text-slate-500">Pengisian & distribusi BBM unit operasional</span>
+                                    </div>
+                                    <div class="bg-white border border-red-500 text-slate-800 font-semibold px-4 py-2 rounded-lg shadow-sm text-center">
+                                        Checker
+                                        <span class="block text-xs font-normal text-slate-500">Verifikasi ritase, jam kerja alat & volume</span>
+                                    </div>
+                                    <div class="bg-white border border-red-500 text-slate-800 font-semibold px-4 py-2 rounded-lg shadow-sm text-center">
+                                        Driver Dump Truck
+                                        <span class="block text-xs font-normal text-slate-500">Pengangkutan material batubara & overburden</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Divisi Maintenance -->
+                            <div class="flex flex-col items-center">
+                                <div class="bg-navy-900 text-white font-bold px-6 py-2.5 rounded-xl shadow text-center w-full">
+                                    Divisi Maintenance
+                                </div>
+                                <div class="h-4 w-0.5 bg-red-600"></div>
+                                <div class="space-y-2.5 w-full">
+                                    <div class="bg-white border border-red-500 text-slate-800 font-semibold px-4 py-2 rounded-lg shadow-sm text-center">
+                                        Helper
+                                        <span class="block text-xs font-normal text-slate-500">Membantu teknisi/mekanik perawatan alat berat</span>
+                                    </div>
+                                    <div class="bg-white border border-red-500 text-slate-800 font-semibold px-4 py-2 rounded-lg shadow-sm text-center">
+                                        Pump Man
+                                        <span class="block text-xs font-normal text-slate-500">Operasional & perawatan pompa dewatering</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 1B: OTHER SCHEME MARKET COAL DISTRIBUTION -->
+            <div id="tab-market" class="struktur-content hidden space-y-6">
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <h3 class="font-bold text-navy-900 text-lg mb-2">Alur Bisnis & Distribusi Pasar Batubara (Other Scheme Market Coal Distribution)</h3>
+                    <p class="text-sm text-slate-600 mb-6">Pemetaan tahapan komersial mulai dari negosiasi penawaran harga, pembukaan instrumen pembayaran Letter of Credit (L/C), validasi keuangan, hingga persiapan produksi tambang.</p>
+                    
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <!-- Kolom 1 -->
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm relative">
+                            <span class="inline-block px-3 py-1 bg-amber-100 text-amber-800 text-xs font-bold rounded-full mb-3">Tahap 1 • Penawaran & Pembukaan L/C</span>
+                            <ol class="space-y-3 text-sm text-slate-700 list-decimal list-inside">
+                                <li><strong>Permintaan Penawaran:</strong> Prospective Buyer mengirimkan surat permintaan quotation ke Dept. Marketing.</li>
+                                <li><strong>Persetujuan Direksi:</strong> Marketing meminta persetujuan quotation ke Direksi. Jika disetujui (Yes), dokumen pendukung dikirim ke calon pembeli.</li>
+                                <li><strong>Negosiasi Bisnis:</strong> Calon pembeli meninjau quotation, konfirmasi business meeting, dan membahas kontrak bisnis bersama.</li>
+                                <li><strong>Pembukaan L/C:</strong> Jika sepakat (OK -> Yes), pembeli membuka <em>Initial L/C</em> melalui Issuing Bank, mengabarkan ke Marketing, dan Issuing Bank meneruskan info ke Beneficiary Bank perusahaan.</li>
+                            </ol>
+                        </div>
+
+                        <!-- Kolom 2 -->
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm relative">
+                            <span class="inline-block px-3 py-1 bg-sky-100 text-sky-800 text-xs font-bold rounded-full mb-3">Tahap 2 • Validasi Keuangan & Estimasi</span>
+                            <ol class="space-y-3 text-sm text-slate-700 list-decimal list-inside">
+                                <li><strong>Konfirmasi L/C:</strong> Beneficiary Bank menginformasikan pembukuan L/C ke departemen Keuangan (Finance).</li>
+                                <li><strong>Validasi Bank:</strong> Finance memvalidasi L/C dan memprosesnya ke Beneficiary Bank.</li>
+                                <li><strong>Laporan ke Direksi:</strong> Jika sah (OK -> Yes), Finance melapor ke Direksi terkait pemrosesan Initial L/C. Direksi menginstruksikan Marketing melakukan <em>follow up order</em>.</li>
+                                <li><strong>Perencanaan & Biaya:</strong> Mining Estimator menyusun perencanaan order dan menjalankan prosedur perhitungan biaya <em>Mining To Port Cost</em> atau <em>FOB</em>.</li>
+                            </ol>
+                        </div>
+
+                        <!-- Kolom 3 -->
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm relative">
+                            <span class="inline-block px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full mb-3">Tahap 3 • Penetapan Harga & Produksi</span>
+                            <ol class="space-y-3 text-sm text-slate-700 list-decimal list-inside">
+                                <li><strong>Review & Pengajuan Harga:</strong> Mining Estimator meninjau L/C & kontrak, lalu mengajukan harga Mining To Port / FOB ke Direksi.</li>
+                                <li><strong>Pengajuan Kontrak Pembelian:</strong> Jika harga disetujui (Yes), Marketing mengajukan permintaan pembelian Buyer berdasarkan kontrak untuk ditinjau Direksi.</li>
+                                <li><strong>Persetujuan Penyediaan:</strong> Direksi menyetujui penyediaan permintaan Buyer dan meneruskannya ke Mine Operation.</li>
+                                <li><strong>Persiapan Produksi:</strong> Mine Operation meninjau permintaan dan menjalankan prosedur persiapan produksi batubara hingga selesai (END).</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 1C: METODOLOGI & PERENCANAAN PERTAMBANGAN -->
+            <div id="tab-metodologi" class="struktur-content hidden space-y-6">
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-full bg-white shadow-sm overflow-hidden flex items-center justify-center shrink-0">
+                            <img src="ptbaharialamceria.jpg" alt="Logo PT. Bahari Alam Ceria" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <svg viewBox="0 0 200 200" class="w-full h-full hidden">
+                                <circle cx="100" cy="100" r="95" fill="#ffffff" stroke="#000000" stroke-width="6"/>
+                                <circle cx="100" cy="100" r="61" fill="none" stroke="#000000" stroke-width="3"/>
+                                <path d="M100 52 V144 M72 74 H128 M58 116 C58 148, 142 148, 142 116" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+                                <circle cx="100" cy="48" r="8" fill="none" stroke="#dc2626" stroke-width="5"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-navy-900 text-lg">Metodologi & Perencanaan Pertambangan Batubara</h3>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <!-- Input -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="bg-white p-4 rounded-xl border-l-4 border-navy-900 shadow-sm">
+                                <h4 class="font-bold text-navy-900 text-sm mb-2">1. Data Eksplorasi (Input Utama)</h4>
+                                <ul class="text-xs text-slate-600 space-y-1 list-disc list-inside">
+                                    <li>Peta Topografi dan Geologi</li>
+                                    <li>Kajian Geoteknik dan Geohidrologi</li>
+                                    <li>Bor Eksplorasi & Singkapan Lapisan Batubara</li>
+                                    <li>Analisis Kualitas Batubara</li>
+                                </ul>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border-l-4 border-amber-500 shadow-sm">
+                                <h4 class="font-bold text-navy-900 text-sm mb-2">2. Infrastruktur Tambang</h4>
+                                <ul class="text-xs text-slate-600 space-y-1 list-disc list-inside">
+                                    <li>Kantor, Bengkel, Gudang, Base Camp, dll.</li>
+                                    <li>Jalan Angkut (Hauling Road)</li>
+                                    <li>Fasilitas Barge Loader & Ship Loader</li>
+                                </ul>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border-l-4 border-sky-600 shadow-sm">
+                                <h4 class="font-bold text-navy-900 text-sm mb-2">3. Organisasi & SDM</h4>
+                                <p class="text-xs text-slate-600">Kesiapan struktur organisasi pertambangan dan sumber daya manusia terlatih untuk mendukung target produksi.</p>
+                            </div>
+                        </div>
+
+                        <!-- Inti Perencanaan -->
+                        <div class="bg-navy-900 text-white p-5 rounded-xl shadow">
+                            <h4 class="font-bold text-amber-400 text-sm uppercase tracking-wide mb-2">Inti Rencana Pertambangan</h4>
+                            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-xs">
+                                <div class="bg-white/10 p-2.5 rounded-lg">1. Cadangan Mineable & Marketable</div>
+                                <div class="bg-white/10 p-2.5 rounded-lg">2. Penentuan Target Produksi</div>
+                                <div class="bg-white/10 p-2.5 rounded-lg">3. Peralatan Penambangan</div>
+                                <div class="bg-white/10 p-2.5 rounded-lg">4. Layout Rencana Tambang</div>
+                                <div class="bg-white/10 p-2.5 rounded-lg">5. Gugusan Lapisan Tambang</div>
+                            </div>
+                        </div>
+
+                        <!-- 3 Pilar Operasional & Keputusan -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="bg-white p-4 rounded-xl border border-slate-200">
+                                <h5 class="font-bold text-emerald-700 text-sm mb-1"><i class="fas fa-shield-alt mr-1"></i> Lingkungan & K3</h5>
+                                <p class="text-xs text-slate-600">Pengelolaan lingkungan tambang serta kesehatan dan keselamatan pekerja tambang.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-slate-200">
+                                <h5 class="font-bold text-amber-700 text-sm mb-1"><i class="fas fa-cogs mr-1"></i> Pengolahan Batubara</h5>
+                                <p class="text-xs text-slate-600">Penentuan spesifikasi feeding, spesifikasi hasil produk, target produksi, hingga pemasaran Domestik & Ekspor.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-slate-200">
+                                <h5 class="font-bold text-sky-700 text-sm mb-1"><i class="fas fa-hands-helping mr-1"></i> Pengembangan Masyarakat</h5>
+                                <p class="text-xs text-slate-600">Perencanaan pascatambang dan program Corporate Social Responsibility (CSR).</p>
+                            </div>
+                        </div>
+
+                        <!-- Kajian Kelayakan -->
+                        <div class="bg-amber-50 border border-amber-200 p-4 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+                            <div>
+                                <span class="font-bold text-navy-900 text-sm">Evaluasi Akhir: Kajian Kelayakan (Feasibility Study)</span>
+                                <p class="text-xs text-slate-600">Menentukan kelanjutan proyek berdasarkan seluruh aspek teknis, lingkungan, sosial, dan pemasaran.</p>
+                            </div>
+                            <div class="flex gap-3">
+                                <span class="px-4 py-2 rounded-lg bg-emerald-600 text-white text-xs font-bold">LAYAK → EKSPLOITASI</span>
+                                <span class="px-4 py-2 rounded-lg bg-red-600 text-white text-xs font-bold">TIDAK LAYAK → STOP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 1E: SCHEME COAL DISTRIBUTION -->
+            <div id="tab-distribusi" class="struktur-content hidden space-y-6">
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-full bg-white shadow-sm overflow-hidden flex items-center justify-center shrink-0">
+                            <img src="ptbaharialamceria.jpg" alt="Logo PT. Bahari Alam Ceria" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <svg viewBox="0 0 200 200" class="w-full h-full hidden">
+                                <circle cx="100" cy="100" r="95" fill="#ffffff" stroke="#000000" stroke-width="6"/>
+                                <circle cx="100" cy="100" r="61" fill="none" stroke="#000000" stroke-width="3"/>
+                                <path d="M100 52 V144 M72 74 H128 M58 116 C58 148, 142 148, 142 116" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+                                <circle cx="100" cy="48" r="8" fill="none" stroke="#dc2626" stroke-width="5"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-navy-900 text-lg">Skema Distribusi Batubara (Scheme Coal Distribution)</h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-xs font-bold text-amber-600 mb-1">TAHAP 01</div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-2">Penambangan & Penumpukan Awal</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                <li><strong>Quarry Mining:</strong> Penggalian di area tambang batubara.</li>
+                                <li><strong>Hauling:</strong> Pengangkutan dengan dumptruck/excavator ke Stock ROM Front 1 & Stock Pile Front 1.</li>
+                                <li><strong>Reklamasi:</strong> Pembuangan overburden untuk reklamasi pascatambang.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-xs font-bold text-amber-600 mb-1">TAHAP 02</div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-2">Pengolahan & Pemuatan Dermaga</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                <li><strong>Stock Pile Crushing Front 2:</strong> Peremukan guna menyesuaikan ukuran butiran.</li>
+                                <li><strong>Processing:</strong> Pemisahan kalori tinggi & rendah, quality check & washing.</li>
+                                <li><strong>Jetty Conveyor:</strong> Pemuatan ke dermaga via konveyor / manual loading.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-xs font-bold text-amber-600 mb-1">TAHAP 03</div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-2">Pengapalan & Opsi Trading</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                <li><strong>Barge Transshipment:</strong> Pemuatan ke tongkang (Trading Option 1: FOB in Barge).</li>
+                                <li><strong>Mother Vessel Transshipment:</strong> Pemindahan ke kapal induk di laut lepas (Trading Option 2: FOB on Mother Vessel).</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-xs font-bold text-amber-600 mb-1">TAHAP 04</div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-2">Quality Checking (QC)</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                <li><strong>QC 1 (Tambang):</strong> Sampling dari aktivitas drilling untuk klasifikasi kalori tinggi & rendah sebelum hauling.</li>
+                                <li><strong>QC 2 (Transshipment):</strong> Penyiapan dokumen dan analisis akhir oleh independent surveyor.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 2. UKL - UPL -->
+    <!-- ===================================================================== -->
+    <section id="ukl-upl" class="py-16 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider">Menu 02 • Komitmen Lingkungan</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Program Pengelolaan & Pemantauan Lingkungan (UKL-UPL)</h2>
+                    <p class="text-slate-600 mt-2 max-w-3xl">Berdasarkan Izin UKL-UPL DLH Kabupaten Tanah Bumbu No. 660.4 / 783 / TALING-DLH / 2017 untuk Pembangunan & Operasi Pelabuhan Khusus Batubara di Desa Satui Barat.</p>
+                </div>
+            </div>
+
+            <!-- 8 Aspek Dampak Badges -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm mb-8">
+                <h3 class="text-sm font-bold text-navy-900 mb-3"><i class="fas fa-clipboard-list text-emerald-600 mr-2"></i>8 Fokus Dampak yang Dikelola & Dipantau:</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold">
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">1</span> Kualitas Udara</div>
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">2</span> Kebisingan</div>
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">3</span> Hidrologi</div>
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">4</span> Kualitas Air</div>
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">5</span> Biota Air</div>
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">6</span> Sosial Ekonomi</div>
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">7</span> Sosial Budaya</div>
+                    <div class="bg-emerald-50 text-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-100 flex items-center"><span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] mr-2">8</span> Kesehatan Masyarakat</div>
+                </div>
+            </div>
+
+            <!-- Accordion Tahap Pra-Konstruksi & Tahap Operasi -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Tahap Pra-Konstruksi -->
+                <div class="space-y-4">
+                    <div class="bg-navy-900 text-white px-5 py-3.5 rounded-xl font-bold text-sm flex items-center justify-between">
+                        <span><i class="fas fa-hard-hat text-amber-400 mr-2"></i> TAHAP PRA-KONSTRUKSI</span>
+                        <span class="text-xs font-normal text-slate-300">Desa Satui Barat, Kec. Satui</span>
+                    </div>
+
+                    <!-- Card 1 -->
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                        <h4 class="font-bold text-navy-900 text-base">1. Dampak Terhadap Sosial Ekonomi</h4>
+                        <p class="text-xs text-slate-600"><strong>Sumber Dampak:</strong> Pembebasan lahan dan kegiatan penerimaan tenaga kerja.</p>
+                        <p class="text-xs text-slate-600"><strong>Tolak Ukur:</strong> Persepsi positif masyarakat ≥ 80%, penyerapan tenaga kerja lokal, upah sesuai UMP sektor, kontribusi PAD.</p>
+                        <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-700 space-y-1">
+                            <p class="font-semibold text-navy-900">Upaya Pengelolaan:</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Memprioritaskan kesempatan kerja bagi pekerja lokal sesuai kualifikasi.</li>
+                                <li>Pemberian insentif & gaji non-diskriminatif sesuai peraturan pemerintah.</li>
+                                <li>Melibatkan kelembagaan masyarakat lokal dalam rekrutmen.</li>
+                            </ul>
+                        </div>
+                        <p class="text-[11px] text-slate-500"><strong>Pengawas & Pelaporan:</strong> DLH Kab. Tanah Bumbu, Dinas ESDM Prov. Kalsel, Dinsosnakertrans, BPN, Dinas Kelautan & Perikanan.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                        <h4 class="font-bold text-navy-900 text-base">2. Sikap dan Persepsi Masyarakat</h4>
+                        <p class="text-xs text-slate-600"><strong>Tujuan:</strong> Menghindari konflik klaim lahan & membangun dukungan masyarakat melalui sosialisasi berkelanjutan.</p>
+                        <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-700 space-y-1">
+                            <p class="font-semibold text-navy-900">Upaya Pengelolaan:</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Komunikasi rencana Pelabuhan Khusus secara formal/non-formal.</li>
+                                <li>Pemberdayaan ekonomi masyarakat melalui bantuan teknis usaha & permodalan.</li>
+                                <li>Jaminan asuransi jiwa pekerja dan pembentukan organisasi K3.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                        <h4 class="font-bold text-navy-900 text-base">3. Dampak Terhadap Kesehatan Masyarakat</h4>
+                        <p class="text-xs text-slate-600"><strong>Tujuan:</strong> Mencegah penularan penyakit menular antar tenaga kerja maupun masyarakat sekitar.</p>
+                        <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-700 space-y-1">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Seleksi tenaga kerja dengan syarat pemeriksaan kesehatan (MCU).</li>
+                                <li>Penyuluhan kesehatan bagi tenaga kerja pendatang & kerjasama layanan dengan Puskesmas setempat.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tahap Operasi -->
+                <div class="space-y-4">
+                    <div class="bg-emerald-800 text-white px-5 py-3.5 rounded-xl font-bold text-sm flex items-center justify-between">
+                        <span><i class="fas fa-recycle text-emerald-300 mr-2"></i> TAHAP OPERASI</span>
+                        <span class="text-xs font-normal text-emerald-100">Pendekatan Teknologi</span>
+                    </div>
+
+                    <!-- Card 1 -->
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                        <h4 class="font-bold text-navy-900 text-base">1. Dampak Terhadap Kualitas Udara</h4>
+                        <p class="text-xs text-slate-600"><strong>Tolak Ukur:</strong> Baku mutu SE Menaker No. SE-01/Men/1997 tentang NAB Faktor Kimia di Udara Lingkungan Kerja.</p>
+                        <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-700 space-y-1">
+                            <p class="font-semibold text-navy-900">Upaya Pengendalian Debu & Emisi:</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Menutup bak truk batubara dengan terpal & pembatasan kecepatan maks. 40 km/jam.</li>
+                                <li>Penyiraman stockpile dengan air dicampur <strong>PIC & larutan Solindo</strong>.</li>
+                                <li>Belt conveyor dilengkapi <em>stacker/reclaimer</em> dan <em>water sprayer</em> saat loading ke tongkang.</li>
+                                <li>Mempertahankan sabuk hijau vegetasi pohon & uji emisi berkala.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                        <h4 class="font-bold text-navy-900 text-base">2. Dampak Terhadap Kebisingan</h4>
+                        <p class="text-xs text-slate-600"><strong>Tolak Ukur:</strong> Kepmenaker No. Kep. 51/Men/1999 tentang Nilai Ambang Batas Kebisingan.</p>
+                        <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-700 space-y-1">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Zonasi Ruang Terbuka Hijau (RTH) di sekitar area pelabuhan khusus.</li>
+                                <li>Perawatan periodik mesin, knalpot (muffler), & uji kebisingan alat.</li>
+                                <li>Wajib APD <em>ear plug / ear muff</em> pada area kerja dengan kebisingan > 85 dB.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                        <h4 class="font-bold text-navy-900 text-base">3. Dampak Terhadap Hidrologi & Air Limpasan</h4>
+                        <p class="text-xs text-slate-600"><strong>Tujuan:</strong> Mengendalikan debit air larian (run-off) dan mencegah erosi/banjir lokal.</p>
+                        <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-700 space-y-1">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Pembuatan saluran drainase parit di sisi jalan angkut menuju <strong>kolam pengendap (settling pond)</strong>.</li>
+                                <li>Fasilitas pencucian roda kendaraan (<em>wheel washing</em>) sebelum keluar ke jalan umum.</li>
+                                <li>Penggunaan bahan bakar rendah sulfur / biodiesel (B35/B40) & pengerasan jalan utama.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. POLA DAN TATA KERJA -->
+    <!-- ===================================================================== -->
+    <section id="tata-kerja" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Menu 03 • Standar Operasional Prosedur</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Pola dan Tata Kerja Jasa Kepelabuhanan</h2>
+                <p class="text-slate-600 mt-2 max-w-3xl">Prosedur operasional Terminal Khusus Untuk Kepentingan Umum PT. Bahari Alam Ceria di Desa Satui Barat, Kec. Satui, Kab. Tanah Bumbu.</p>
+            </div>
+
+            <!-- Interactive SOP Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- SOP 1: Bongkar Muat -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amber-400 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fas fa-dolly-flatbed text-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-lg mb-3">3.1 Prosedur Bongkar Muat</h3>
+                    <ul class="text-xs text-slate-600 space-y-2 list-disc list-inside leading-relaxed">
+                        <li>Penumpukan dilakukan setelah menyetujui tata cara Terminal Khusus, menyerahkan jadwal penumpukan, surat tugas pengawas, dan jadwal transshipment (tug boat/tongkang/vessel).</li>
+                        <li>Setiap pengiriman dicatat pada pos pintu masuk dan penempatan blok diatur manajemen terminal.</li>
+                        <li><strong>Penyandaran Kapal:</strong> Pemberitahuan agen 7 hari s/d 24 jam sebelum sandar, izin sandar Kepala Terminal Khusus, <em>initial draft</em>, dan pembersihan lantai tongkang maks. 1 jam sebelum loading.</li>
+                        <li>Arah <em>swing conveyor</em> diatur petugas untuk menjaga keseimbangan kapal.</li>
+                    </ul>
+                </div>
+
+                <!-- SOP 2: Persyaratan Stockpile & Loading -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amber-400 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fas fa-layer-group text-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-lg mb-3">3.2 Syarat Pemakaian Stockpile & Loading</h3>
+                    <ul class="text-xs text-slate-600 space-y-2 list-disc list-inside leading-relaxed">
+                        <li>Stockpile hanya bagi pemilik barang (shipper) berizin hauling dari PT. Bahari Alam Ceria.</li>
+                        <li>Bongkar muat dilakukan oleh <strong>Perusahaan Bongkar Muat (PBM)</strong> resmi yang ditunjuk.</li>
+                        <li><strong>Wewenang Manager Terminal:</strong> Menentukan jumlah personil shipper, jadwal penumpukan/pemuatan, batas maksimum volume & draft tongkang tertinggi demi keselamatan pelayaran, serta izin keluar awak kapal asing.</li>
+                        <li>Wajib menjaga ketertiban lingkungan dan pencegahan bahaya kebakaran.</li>
+                    </ul>
+                </div>
+
+                <!-- SOP 3: Tata Tertib Wilayah Terminal -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amber-400 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fas fa-user-shield text-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-lg mb-3">3.3 Peraturan Memasuki Wilayah Terminal</h3>
+                    <ul class="text-xs text-slate-600 space-y-2 list-disc list-inside leading-relaxed">
+                        <li>Wajib memperoleh izin Manager Terminal dan melapor di pos pintu masuk.</li>
+                        <li>Menyerahkan surat tugas personil maksimal <strong>24 jam</strong> sebelum pelaksanaan kegiatan. Tamu perusahaan wajib memakai tanda pengenal khusus.</li>
+                        <li><strong class="text-red-600">Larangan Keras:</strong> Membawa/memakai senjata api & senjata tajam, membawa/mengonsumsi miras dan narkoba, serta membawa keluarga menginap di mess terminal khusus.</li>
+                    </ul>
+                </div>
+
+                <!-- SOP 4: Sistem Penumpukan & Urutan Conveyor -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amber-400 transition md:col-span-2">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-900 flex items-center justify-center mb-4">
+                        <i class="fas fa-conveyor-belt text-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-lg mb-3">3.4 Sistem Penumpukan & Urutan Pemuatan Conveyor</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-slate-600 leading-relaxed">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200">
+                            <p class="font-bold text-navy-900 mb-1.5">Supply ke Hopper:</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Supply dari blok penumpukan ke bibir hopper oleh dumptruck tiap <strong>3 menit</strong> (1 unit ± 7 ton).</li>
+                                <li>Penumpukan awal dilakukan <strong>12 unit dumptruck</strong> (26 menit sebelum conveyor beroperasi).</li>
+                                <li>Wheel loader mendorong batubara ke mulut hopper dengan kapasitas <strong>± 8 ton/menit</strong>.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200">
+                            <p class="font-bold text-navy-900 mb-1.5">Tahapan Curahan ke Tongkang:</p>
+                            <ol class="list-decimal list-inside space-y-1">
+                                <li>Curahan pertama di bagian <strong>tengah tongkang</strong> (± 30% muatan).</li>
+                                <li>Swing conveyor ke <strong>bagian kiri</strong> hingga mencapai 50% muatan.</li>
+                                <li>Swing conveyor ke <strong>bagian kanan</strong> hingga mencapai 90% muatan.</li>
+                                <li>Penyeimbangan sela gundugan tengah-kiri & tengah-kanan.</li>
+                                <li>Pemeriksaan batas draft & pencatatan <em>timesheet (loading record)</em> bersama Syahbandar UPP Sei Danau Satui.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SOP 5: Dokumentasi & Keadaan Darurat -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amber-400 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fas fa-file-signature text-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-lg mb-3">3.5 Dokumentasi & Emergency</h3>
+                    <ul class="text-xs text-slate-600 space-y-2 list-disc list-inside leading-relaxed">
+                        <li>Shipper/pelayaran menerima <em>shipping schedule</em> dari Manager Terminal & wajib menyerahkan <em>shipping information</em> serta dokumen ekspor.</li>
+                        <li>PBM mencatat jumlah muatan berdasarkan <strong>final draft</strong> dan melapor ke Manager Terminal & Kepala Kantor UPP Sei Danau Satui.</li>
+                        <li>Kapal dalam kondisi <em>emergency</em> ditangani segera sesuai SOP keadaan darurat.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. PERALATAN -->
+    <!-- ===================================================================== -->
+    <section id="peralatan" class="py-16 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Menu 04 • Armada & Fasilitas</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Daftar Peralatan Pelabuhan & Preparasi</h2>
+                <p class="text-slate-600 mt-2 max-w-3xl">Dukungan armada alat berat pelabuhan dan fasilitas instalasi pengolahan untuk menjamin kelancaran operasional bongkar muat.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Daftar Peralatan Pelabuhan (8 Items) -->
+                <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="bg-navy-900 text-white px-6 py-4 flex justify-between items-center">
+                        <h3 class="font-bold text-base">Daftar Peralatan Pelabuhan (20 Total Unit)</h3>
+                        <span class="text-xs bg-amber-500 text-navy-900 font-bold px-2.5 py-1 rounded-full">Siap Operasi</span>
+                    </div>
+                    <div class="divide-y divide-slate-100">
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-xs font-bold text-slate-400 uppercase bg-slate-50">
+                            <div class="col-span-2">No</div>
+                            <div class="col-span-6">Nama Alat</div>
+                            <div class="col-span-4 text-right">Jumlah / Unit</div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">01</div>
+                            <div class="col-span-6 font-bold text-navy-900">Excavator</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-amber-100 text-amber-800 font-bold rounded-lg text-xs">1 Unit</span></div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">02</div>
+                            <div class="col-span-6 font-bold text-navy-900">Bulldozer</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-amber-100 text-amber-800 font-bold rounded-lg text-xs">1 Unit</span></div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">03</div>
+                            <div class="col-span-6 font-bold text-navy-900">Truk Hino (Dump Truck)</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-navy-900 text-white font-bold rounded-lg text-xs">5 Unit</span></div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">04</div>
+                            <div class="col-span-6 font-bold text-navy-900">Wheel Loader</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-sky-100 text-sky-800 font-bold rounded-lg text-xs">3 Unit</span></div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">05</div>
+                            <div class="col-span-6 font-bold text-navy-900">Water Pump</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-emerald-100 text-emerald-800 font-bold rounded-lg text-xs">2 Unit</span></div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">06</div>
+                            <div class="col-span-6 font-bold text-navy-900">Genset</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-sky-100 text-sky-800 font-bold rounded-lg text-xs">3 Unit</span></div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">07</div>
+                            <div class="col-span-6 font-bold text-navy-900">Mobil Operasional</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-sky-100 text-sky-800 font-bold rounded-lg text-xs">3 Unit</span></div>
+                        </div>
+                        <div class="grid grid-cols-12 px-6 py-3.5 text-sm items-center hover:bg-slate-50">
+                            <div class="col-span-2 font-semibold text-slate-500">08</div>
+                            <div class="col-span-6 font-bold text-navy-900">Water Tank</div>
+                            <div class="col-span-4 text-right"><span class="px-3 py-1 bg-emerald-100 text-emerald-800 font-bold rounded-lg text-xs">2 Unit</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peralatan Pengolahan / Preparasi Batubara -->
+                <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-4">
+                    <h3 class="font-bold text-navy-900 text-base border-b border-slate-100 pb-3">
+                        <i class="fas fa-cogs text-amber-500 mr-2"></i>Peralatan Pengolahan / Preparasi
+                    </h3>
+                    <div class="space-y-3 text-xs">
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="font-bold text-navy-900 block">1. Vibrating Hopper</span>
+                            <span class="text-slate-600">Menampung batubara langsung dari tambang untuk proses preparasi.</span>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="font-bold text-navy-900 block">2. Coal Crusher (Single Toggle Jaw Crusher)</span>
+                            <span class="text-slate-600">Kapasitas 100 ton/jam untuk mereduksi ukuran butir batubara primer.</span>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="font-bold text-navy-900 block">3. Vibrating Screen</span>
+                            <span class="text-slate-600">Memisahkan ukuran butir batubara sesuai spesifikasi permintaan konsumen (1,0 cm – 5,0 cm).</span>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="font-bold text-navy-900 block">4. Belt Conveyor</span>
+                            <span class="text-slate-600">Mengangkut batubara bersih hasil crushing menuju tempat penimbunan sementara / dermaga.</span>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="font-bold text-navy-900 block">5. Wheel Loader & Dump Truck</span>
+                            <span class="text-slate-600">Pemuatan dan pengangkutan batubara bersih siap jual ke stockpile pengapalan.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. KERJASAMA (KEMITRAAN STRATEGIS & LAYANAN) -->
+    <!-- ===================================================================== -->
+    <section id="kerjasama" class="py-16 bg-navy-900 text-white border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6 space-y-5">
+                    <span class="text-amber-400 font-bold text-xs uppercase tracking-wider">Menu 05 • Kemitraan Bisnis</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold">Peluang Kerjasama & Layanan Terminal Khusus</h2>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Sebagai pemegang izin Terminal Khusus Untuk Kepentingan Umum di Desa Satui Barat, Kabupaten Tanah Bumbu, PT. Bahari Alam Ceria membuka peluang kemitraan strategis bagi perusahaan tambang (Shipper), perusahaan pelayaran (Shipping), Perusahaan Bongkar Muat (PBM), maupun pembeli domestik dan ekspor.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="bg-white/10 p-4 rounded-xl border border-white/10">
+                            <i class="fas fa-warehouse text-amber-400 text-lg mb-2"></i>
+                            <h4 class="font-bold text-sm">Jasa Stockpile & Crushing</h4>
+                            <p class="text-xs text-slate-300 mt-1">Penyewaan lahan penumpukan transit dan fasilitas peremukan (crushing plant).</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded-xl border border-white/10">
+                            <i class="fas fa-ship text-amber-400 text-lg mb-2"></i>
+                            <h4 class="font-bold text-sm">Jetty Loading & Transshipment</h4>
+                            <p class="text-xs text-slate-300 mt-1">Pemuatan batubara ke tongkang (FOB Barge) hingga Mother Vessel.</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded-xl border border-white/10">
+                            <i class="fas fa-handshake text-amber-400 text-lg mb-2"></i>
+                            <h4 class="font-bold text-sm">Coal Trading & Offtake</h4>
+                            <p class="text-xs text-slate-300 mt-1">Kerjasama suplai batubara berbagai spesifikasi kalori dengan dukungan L/C perbankan.</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded-xl border border-white/10">
+                            <i class="fas fa-truck-moving text-amber-400 text-lg mb-2"></i>
+                            <h4 class="font-bold text-sm">Joint Operation Tambang</h4>
+                            <p class="text-xs text-slate-300 mt-1">Kemitraan kontraktor pertambangan, hauling, dan manajemen operasional site.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Pengajuan Kerjasama Interaktif -->
+                <div class="lg:col-span-6 bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-xl">
+                    <h3 class="text-lg font-extrabold text-navy-900 mb-1">Formulir Pengajuan Kerjasama / Quotation</h3>
+                    <p class="text-xs text-slate-500 mb-5">Tim Marketing & Manajemen Terminal Khusus kami akan segera menindaklanjuti permintaan Anda.</p>
+                    
+                    <form id="kerjasama-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Perusahaan / Instansi</label>
+                                <input type="text" required placeholder="PT. Mitra Energi..." class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:border-amber-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Nama PIC & Jabatan</label>
+                                <input type="text" required placeholder="Budi Santoso - Manager" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:border-amber-500">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Email / No. WhatsApp</label>
+                                <input type="text" required placeholder="email@perusahaan.com" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:border-amber-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Jenis Kerjasama</label>
+                                <select class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:border-amber-500 bg-white">
+                                    <option>Penggunaan Stockpile & Jetty Loading</option>
+                                    <option>Pembelian Batubara (FOB Barge / MV)</option>
+                                    <option>Jasa Crushing & Preparasi</option>
+                                    <option>Kemitraan Pelayaran / PBM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Detail Kebutuhan / Estimasi Volume (MT)</label>
+                            <textarea rows="3" required placeholder="Tuliskan rencana jadwal pengiriman, spesifikasi kalori, atau kebutuhan fasilitas..." class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:border-amber-500"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy-900 font-bold text-sm transition shadow">
+                            Kirim Permintaan Kerjasama <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                    <!-- Message Box Pengganti Alert -->
+                    <div id="form-feedback" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium">
+                        <i class="fas fa-check-circle text-emerald-600 mr-1.5"></i> Terima kasih! Permintaan kerjasama Anda telah tercatat dan akan diteruskan ke Departemen Marketing PT. Bahari Alam Ceria.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LEGALITAS -->
+    <!-- ===================================================================== -->
+    <section id="legalitas" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Menu 06 • Kepatuhan Hukum & Perizinan</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Legalitas Usaha & Dasar Perundangan</h2>
+                <p class="text-slate-600 mt-2 max-w-3xl">Seluruh kegiatan operasional PT. Bahari Alam Ceria berlandaskan izin resmi pemerintah pusat maupun pemerintah daerah Provinsi Kalimantan Selatan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Legalitas Usaha -->
+                <div class="lg:col-span-7 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-bold text-navy-900 text-lg flex items-center">
+                            <i class="fas fa-file-contract text-amber-600 mr-2"></i> Dokumen Legalitas Perusahaan
+                        </h3>
+                        <div class="w-11 h-11 rounded-full bg-white shadow-sm overflow-hidden flex items-center justify-center shrink-0">
+                            <img src="ptbaharialamceria.jpg" alt="Logo Resmi PT. Bahari Alam Ceria" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <svg viewBox="0 0 200 200" class="w-full h-full hidden">
+                                <circle cx="100" cy="100" r="95" fill="#ffffff" stroke="#000000" stroke-width="6"/>
+                                <circle cx="100" cy="100" r="61" fill="none" stroke="#000000" stroke-width="3"/>
+                                <path d="M100 52 V144 M72 74 H128 M58 116 C58 148, 142 148, 142 116" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+                                <circle cx="100" cy="48" r="8" fill="none" stroke="#dc2626" stroke-width="5"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="space-y-3 text-xs">
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Akte Notaris Pendirian</span>
+                            <span class="text-slate-600">No. 25 Tgl 16 Oktober 2001 (Notaris Naiads Gianto, SH)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Akte Notaris Perubahan</span>
+                            <span class="text-slate-600">No. 48 Tgl 10 November 2015 (Notaris Bambang Heru Dfuwilo, SH., MH.)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">NPWP & Alamat Kantor</span>
+                            <span class="text-slate-600 text-right">089.995.1-731.000 (23 Juni 2011) • Awang Mandiri Permai IV Jalur II A No. 77 Surgi Mufti, Banjarmasin Utara</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Surat Ijin Usaha Perdagangan (SIUP)</span>
+                            <span class="text-slate-600">No. 503-437/SIUP.KP-X11/BP2TPM/2013 (10 Desember 2014)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Tanda Daftar Perusahaan (TDP)</span>
+                            <span class="text-slate-600">361300000343 (Tgl 20 Mei 2016)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Surat Keterangan Tempat Usaha (SKTU)</span>
+                            <span class="text-slate-600">No. 503-3785/SKTU-PJ.X/BP2TPM/2016</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Izin Penumpukan Barang (IPB)</span>
+                            <span class="text-slate-600">No. 516/75/BP3MD-IPB/2011 (Tgl 20 Mei 2016)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Izin Gangguan (HO) & Izin Tempat Usaha</span>
+                            <span class="text-slate-600">HO No. 660/93/IG/BP3MD/2011 & ITU No. 503/373/ITU/2011</span>
+                        </div>
+                        <div class="bg-amber-50 p-3.5 rounded-xl border border-amber-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Keputusan Kepala DPMPTSP Prov. Kalsel</span>
+                            <span class="font-semibold text-amber-900">Nomor: 503 / 392 / DPNPTSP / IV / 5 / 2018</span>
+                        </div>
+                        <div class="bg-emerald-50 p-3.5 rounded-xl border border-emerald-200 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="font-bold text-navy-900">Izin Lingkungan UKL-UPL DLH Tanah Bumbu</span>
+                            <span class="font-semibold text-emerald-900">Nomor: 660.4 / 783 / TALING-DLH / 2017</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peraturan Pemerintah & Aturan Perundangan -->
+                <div class="lg:col-span-5 bg-navy-900 text-white p-6 rounded-2xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-4 flex items-center text-amber-400">
+                        <i class="fas fa-balance-scale mr-2"></i> Landasan Peraturan Perundangan
+                    </h3>
+                    <ul class="space-y-3.5 text-xs text-slate-200">
+                        <li class="p-3 bg-white/10 rounded-xl border border-white/10">
+                            <strong class="text-white block mb-0.5">UU RI No. 41 Tahun 1999 Jo. UU No. 19 Tahun 2004</strong>
+                            Tentang Kehutanan (Penetapan Perpu No. 1 Tahun 2004).
+                        </li>
+                        <li class="p-3 bg-white/10 rounded-xl border border-white/10">
+                            <strong class="text-white block mb-0.5">UU RI No. 31 Tahun 2004</strong>
+                            Tentang Perikanan.
+                        </li>
+                        <li class="p-3 bg-white/10 rounded-xl border border-white/10">
+                            <strong class="text-white block mb-0.5">UU RI No. 26 Tahun 2007</strong>
+                            Tentang Penataan Ruang.
+                        </li>
+                        <li class="p-3 bg-white/10 rounded-xl border border-white/10">
+                            <strong class="text-white block mb-0.5">UU RI No. 4 Tahun 2009</strong>
+                            Tentang Pertambangan Mineral dan Batubara.
+                        </li>
+                        <li class="p-3 bg-white/10 rounded-xl border border-white/10">
+                            <strong class="text-white block mb-0.5">UU RI No. 22 Tahun 2009</strong>
+                            Tentang Lalu Lintas dan Angkutan Jalan.
+                        </li>
+                        <li class="p-3 bg-white/10 rounded-xl border border-white/10">
+                            <strong class="text-white block mb-0.5">UU RI No. 32 Tahun 2009</strong>
+                            Tentang Perlindungan dan Pengelolaan Lingkungan Hidup.
+                        </li>
+                        <li class="p-3 bg-white/10 rounded-xl border border-white/10">
+                            <strong class="text-white block mb-0.5">Peraturan Pemerintah No. 09 Tahun 2001</strong>
+                            Tentang Kepelabuhanan / Kedermagaan.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. DOKUMENTASI -->
+    <!-- ===================================================================== -->
+    <section id="dokumentasi" class="py-16 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Menu 07 • Galeri Fasilitas Lapangan</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Dokumentasi Pelabuhan & Stockpile Batubara</h2>
+                    <p class="text-slate-600 mt-2 max-w-3xl">Dokumentasi asli infrastruktur operasional PT. Bahari Alam Ceria di Sungai Danau, Desa Satui Barat, Kabupaten Tanah Bumbu, Kalimantan Selatan.</p>
+                </div>
+                <!-- Filter Kategori Dokumentasi -->
+                <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                    <button onclick="filterDocs('all')" id="doc-filter-all" class="doc-filter-btn px-3.5 py-2 rounded-xl bg-navy-900 text-white transition">Semua (9)</button>
+                    <button onclick="filterDocs('pelabuhan')" id="doc-filter-pelabuhan" class="doc-filter-btn px-3.5 py-2 rounded-xl bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition">Pelabuhan & Loading</button>
+                    <button onclick="filterDocs('timbangan')" id="doc-filter-timbangan" class="doc-filter-btn px-3.5 py-2 rounded-xl bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition">Timbangan & Gerbang</button>
+                    <button onclick="filterDocs('stockpile')" id="doc-filter-stockpile" class="doc-filter-btn px-3.5 py-2 rounded-xl bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition">Stockpile & Crusher</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="dokumentasi-grid">
+                <!-- Foto 1: Pelabuhan 1 -->
+                <div data-category="pelabuhan" onclick="openDocModal('Pelabuhan & Dermaga Sisi Timur (Pelabuhan 1)', 'Area dermaga sandar tongkang dilengkapi unit Excavator, Dump Truck, pos pantau, serta rambu keselamatan pelayaran di tepian Sungai Danau, Satui.', 'Pelabuhan 1.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="Pelabuhan 1.jpg" alt="Pelabuhan 1 - Dermaga & Stockpile PT Bahari Alam Ceria" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/0f294a/f59e0b?text=Pelabuhan+1+%E2%80%A2+Dermaga+Satui'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-navy-900/90 text-amber-400 text-[11px] font-bold px-3 py-1 rounded-full">Pelabuhan 1</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Pelabuhan & Dermaga Sandar (Sisi 1)</h4>
+                        <p class="text-xs text-slate-600 mt-1">Fasilitas dermaga beton, pos pengawasan, armada Excavator & Dump Truck di Sungai Danau, Satui.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 2: Pelabuhan 2 -->
+                <div data-category="pelabuhan" onclick="openDocModal('Kantor Operasional Dermaga & Fasilitas Jetty (Pelabuhan 2)', 'Bangunan kantor operasional tepi dermaga, area parkir alat berat Wheel Loader dan Truk Hino, serta rambu K3 pelabuhan.', 'Pelabuhan 2.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="Pelabuhan 2.jpg" alt="Pelabuhan 2 - Kantor Dermaga PT Bahari Alam Ceria" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/0f294a/38bdf8?text=Pelabuhan+2+%E2%80%A2+Kantor+Dermaga'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-navy-900/90 text-amber-400 text-[11px] font-bold px-3 py-1 rounded-full">Pelabuhan 2</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Kantor Operasional & Dermaga (Sisi 2)</h4>
+                        <p class="text-xs text-slate-600 mt-1">Kantor kontrol dermaga, unit Wheel Loader & armada Truk Hino siap melayani bongkar muat tongkang.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 3: Pintu Masuk PT -->
+                <div data-category="timbangan" onclick="openDocModal('Gerbang Utama & Pos Akses Terminal Khusus (Pintu Masuk PT)', 'Akses pintu masuk utama kawasan Pelabuhan & Stockpile PT. Bahari Alam Ceria dilengkapi portal pengamanan dan papan wajib APD / K3.', 'Pintu Masuk PT.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="Pintu Masuk PT.jpg" alt="Pintu Masuk PT Bahari Alam Ceria" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/1e293b/fbbf24?text=Pintu+Masuk+PT+BAC'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-amber-500 text-navy-900 text-[11px] font-bold px-3 py-1 rounded-full">Pintu Masuk PT</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Pintu Masuk & Portal Keamanan Terminal</h4>
+                        <p class="text-xs text-slate-600 mt-1">Gerbang akses terkendali dengan papan informasi K3 dan kewajiban penggunaan APD bagi seluruh personil.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 4: Timbangan 1 -->
+                <div data-category="timbangan" onclick="openDocModal('Pos Jembatan Timbang & Gedung Kontrol (Timbangan 1)', 'Gedung operasional dua lantai jembatan timbang untuk pencatatan tonase setiap ritase angkutan batubara yang masuk dan keluar area stockpile.', 'Timbangan 1.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="Timbangan 1.jpg" alt="Timbangan 1 - Pos Jembatan Timbang" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/334155/34d399?text=Timbangan+1+%E2%80%A2+Pos+Kontrol'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-amber-500 text-navy-900 text-[11px] font-bold px-3 py-1 rounded-full">Timbangan 1</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Gedung Kontrol Jembatan Timbang</h4>
+                        <p class="text-xs text-slate-600 mt-1">Pos pencatatan administrasi dan verifikasi tonase ritase angkutan batubara di pintu masuk stockpile.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 5: Timbangan 2 -->
+                <div data-category="timbangan" onclick="openDocModal('Platform Jembatan Timbang Truk (Timbangan 2)', 'Tampak depan platform jembatan timbang (weighbridge) berkapasitas besar yang mengarah langsung ke hamparan stockpile dan conveyor.', 'timbangan 2.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="timbangan 2.jpg" alt="Timbangan 2 - Platform Jembatan Timbang" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/334155/34d399?text=Timbangan+2+%E2%80%A2+Weighbridge'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-amber-500 text-navy-900 text-[11px] font-bold px-3 py-1 rounded-full">Timbangan 2</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Platform Jembatan Timbang (Weighbridge)</h4>
+                        <p class="text-xs text-slate-600 mt-1">Jalur penimbangan otomatis truk angkut batubara dengan latar belakang stockpile dan jalur belt conveyor.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 6: Timbangan 3 -->
+                <div data-category="timbangan" onclick="openDocModal('Area Penimbangan & Rambu Keselamatan Kerja (Timbangan 3)', 'Sudut pandang samping fasilitas jembatan timbang beserta rambu Utamakan Keselamatan dan Kesehatan Kerja (K3) di lokasi operasional.', 'timbangan 3.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="timbangan 3.jpg" alt="Timbangan 3 - Area Jembatan Timbang & K3" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/334155/34d399?text=Timbangan+3+%E2%80%A2+Area+K3'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-amber-500 text-navy-900 text-[11px] font-bold px-3 py-1 rounded-full">Timbangan 3</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Fasilitas Timbangan & Rambu K3</h4>
+                        <p class="text-xs text-slate-600 mt-1">Penerapan standar K3 dan rambu keselamatan lalu lintas tambang di sekitar area penimbangan.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 7: Stockpile 1 -->
+                <div data-category="stockpile" onclick="openDocModal('Hamparan Lahan Stockpile Batubara (Stockpile 1)', 'Area lapangan penumpukan batubara (Stockpile) yang luas di Sungai Danau, Satui, dengan sistem drainase keliling untuk pengelolaan air limpasan.', 'Stockpile 1.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="Stockpile 1.jpg" alt="Stockpile 1 - Area Penumpukan Batubara" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/064e3b/34d399?text=Stockpile+1+%E2%80%A2+Satui+Barat'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-emerald-600 text-white text-[11px] font-bold px-3 py-1 rounded-full">Stockpile 1</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Hamparan Lapangan Stockpile</h4>
+                        <p class="text-xs text-slate-600 mt-1">Kapasitas penumpukan batubara transit yang luas dan tertata sebelum proses peremukan maupun pengapalan.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 8: Crusher -->
+                <div data-category="stockpile" onclick="openDocModal('Instalasi Crushing Plant & Conveyor (Crusher)', 'Unit mesin Coal Crusher (Jaw Crusher), Hopper, dan rangkaian Belt Conveyor beserta ruang operator untuk preparasi ukuran batubara.', 'Crusher.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="Crusher.jpg" alt="Crusher - Instalasi Peremukan Batubara" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/1e293b/38bdf8?text=Crusher+%E2%80%A2+Crushing+Plant'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-emerald-600 text-white text-[11px] font-bold px-3 py-1 rounded-full">Crusher</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Instalasi Coal Crusher & Conveyor</h4>
+                        <p class="text-xs text-slate-600 mt-1">Mesin peremuk batubara (Crushing Plant) lengkap dengan ruang kontrol dan jalur belt conveyor.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 9: Loading -->
+                <div data-category="pelabuhan" onclick="openDocModal('Aktivitas Loading Batubara dengan Wheel Loader (Loading)', 'Proses pendorongan dan pemuatan batubara di bibir dermaga / hopper menggunakan unit Wheel Loader menuju jalur pemuatan tongkang.', 'Loading.jpg')" class="doc-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+                    <div class="h-52 bg-navy-900 relative overflow-hidden">
+                        <img src="Loading.jpg" alt="Loading - Aktivitas Pemuatan Wheel Loader" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/312e81/fbbf24?text=Loading+%E2%80%A2+Wheel+Loader'">
+                        <span class="absolute top-3 right-3 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fas fa-expand-alt mr-1"></i>Perbesar</span>
+                        <span class="absolute bottom-3 left-3 bg-navy-900/90 text-amber-400 text-[11px] font-bold px-3 py-1 rounded-full">Loading</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Aktivitas Loading & Penataan Kargo</h4>
+                        <p class="text-xs text-slate-600 mt-1">Operasional unit Wheel Loader mendorong batubara di area dinding penahan dermaga untuk pemuatan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal untuk Preview Foto Dokumentasi -->
+    <div id="doc-lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeDocModal(event)">
+        <div class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between px-6 py-4 bg-navy-900 text-white">
+                <h3 id="doc-modal-title" class="font-bold text-sm sm:text-base">Judul Dokumentasi</h3>
+                <button onclick="closeDocModal()" class="text-slate-300 hover:text-white p-1">
+                    <i class="fas fa-times text-lg"></i>
+                </button>
+            </div>
+            <div class="bg-slate-900 flex items-center justify-center max-h-[65vh] overflow-hidden">
+                <img id="doc-modal-img" src="" alt="Preview Dokumentasi" class="max-h-[65vh] w-auto object-contain">
+            </div>
+            <div class="p-5 bg-white">
+                <p id="doc-modal-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed"></p>
+                <div class="mt-3 flex items-center justify-between text-[11px] text-slate-400">
+                    <span><i class="fas fa-map-marker-alt text-amber-500 mr-1"></i> Lokasi: Sungai Danau, Satui - Tanah Bumbu, Kalimantan Selatan</span>
+                    <button onclick="closeDocModal()" class="px-4 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+                    <div class="h-48 bg-navy-900 relative flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/600x400/0f294a/f59e0b?text=Quarry+Mining+%26+Hauling" alt="Quarry Mining" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'">
+                        <span class="absolute bottom-3 left-3 bg-navy-900/80 backdrop-blur text-white text-[11px] font-semibold px-3 py-1 rounded-full">Operasional Tambang</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Area Penggalian & Hauling Batubara</h4>
+                        <p class="text-xs text-slate-600 mt-1">Pengangkutan batubara mentah (Raw Coal) menggunakan armada Dump Truck Hino menuju Stock ROM Front 1.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+                    <div class="h-48 bg-navy-900 relative flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/600x400/1e293b/38bdf8?text=Crushing+Plant+1200+Tph" alt="Crushing Plant" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'">
+                        <span class="absolute bottom-3 left-3 bg-navy-900/80 backdrop-blur text-white text-[11px] font-semibold px-3 py-1 rounded-full">Processing & Crushing</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Instalasi Peremukan (Crushing & Screening)</h4>
+                        <p class="text-xs text-slate-600 mt-1">Proses peremukan bertahap menggunakan Grizzly, Jaw Crusher, dan Vibrating Screen menghasilkan ukuran ≤ 50 mm.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+                    <div class="h-48 bg-navy-900 relative flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/600x400/064e3b/34d399?text=Stockpile+Satui+Barat" alt="Stockpile Area" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'">
+                        <span class="absolute bottom-3 left-3 bg-navy-900/80 backdrop-blur text-white text-[11px] font-semibold px-3 py-1 rounded-full">Stockpile Terminal</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Area Penumpukan (Stockpile) Satui Barat</h4>
+                        <p class="text-xs text-slate-600 mt-1">Dilengkapi sistem penyiraman debu (dust suppression) dengan larutan PIC & Solindo serta kolam pengendap.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+                    <div class="h-48 bg-navy-900 relative flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/600x400/312e81/fbbf24?text=Jetty+Conveyor+Loading" alt="Jetty Conveyor" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'">
+                        <span class="absolute bottom-3 left-3 bg-navy-900/80 backdrop-blur text-white text-[11px] font-semibold px-3 py-1 rounded-full">Dermaga & Pemuatan</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Pemuatan Tongkang via Jetty Conveyor</h4>
+                        <p class="text-xs text-slate-600 mt-1">Pemuatan terukur dengan swing conveyor dan water sprayer untuk menjaga keseimbangan draft tongkang.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+                    <div class="h-48 bg-navy-900 relative flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/600x400/0f172a/f87171?text=Quality+Control+%26+Surveyor" alt="Quality Checking" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'">
+                        <span class="absolute bottom-3 left-3 bg-navy-900/80 backdrop-blur text-white text-[11px] font-semibold px-3 py-1 rounded-full">Quality Assurance</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Draft Survey & Pengujian Kualitas</h4>
+                        <p class="text-xs text-slate-600 mt-1">Pemeriksaan initial/final draft serta pengambilan sampel batubara oleh Independent Surveyor.</p>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+                    <div class="h-48 bg-navy-900 relative flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/600x400/14532d/a7f3d0?text=Reklamasi+%26+CSR+Lingkungan" alt="Reklamasi dan CSR" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'">
+                        <span class="absolute bottom-3 left-3 bg-navy-900/80 backdrop-blur text-white text-[11px] font-semibold px-3 py-1 rounded-full">Lingkungan & CSR</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-navy-900 text-sm">Pengelolaan Lingkungan & Pemberdayaan Lokal</h4>
+                        <p class="text-xs text-slate-600 mt-1">Pelaksanaan UKL-UPL, pemeliharaan RTH, reklamasi lahan, dan penyerapan tenaga kerja lokal Kec. Satui.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. PENGOLAHAN BATUBARA -->
+    <!-- ===================================================================== -->
+    <section id="pengolahan" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Menu 08 • Crushing & Screening Plant</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Diagram Alir Proses Pengolahan Batubara</h2>
+                <p class="text-slate-600 mt-2 max-w-3xl">Tahapan peremukan (crushing) dan pemisahan ukuran (screening) untuk mengubah batu asalan (Raw Coal) menjadi produk siap jual berukuran seragam (1,0 cm – 5,0 cm) dengan tingkat recovery <strong>97,5%</strong>.</p>
+            </div>
+
+            <!-- Interactive Flowchart Proses Pengolahan Batubara (Sesuai Gambar 1D) -->
+            <div class="bg-gradient-to-b from-slate-50 to-sky-50 p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-sm">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8">
+                    <div class="w-12 h-12 rounded-full bg-white shadow-sm overflow-hidden flex items-center justify-center shrink-0">
+                        <img src="ptbaharialamceria.jpg" alt="Logo PT. Bahari Alam Ceria" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <svg viewBox="0 0 200 200" class="w-full h-full hidden">
+                            <circle cx="100" cy="100" r="95" fill="#ffffff" stroke="#000000" stroke-width="6"/>
+                            <circle cx="100" cy="100" r="61" fill="none" stroke="#000000" stroke-width="3"/>
+                            <path d="M100 52 V144 M72 74 H128 M58 116 C58 148, 142 148, 142 116" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+                            <circle cx="100" cy="48" r="8" fill="none" stroke="#dc2626" stroke-width="5"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-center font-extrabold text-navy-900 text-lg">PROSES PENGOLAHAN BATU BARA — PT. BAHARI ALAM CERIA</h3>
+                </div>
+                <div class="max-w-4xl mx-auto">
+                    
+                    <!-- Step 0: Raw Coal -->
+                    <div class="flex flex-col items-center">
+                        <div class="bg-white border-2 border-red-600 px-8 py-4 rounded-2xl shadow-md text-center w-72">
+                            <span class="text-xs font-bold text-slate-400 uppercase block">Bahan Baku Awal</span>
+                            <span class="text-lg font-extrabold text-navy-900">(Raw Coal) Batu Asalan</span>
+                        </div>
+                        <div class="py-2 text-xs font-bold text-red-700 flex flex-col items-center">
+                            <div class="h-5 w-0.5 bg-red-600"></div>
+                            <span class="bg-red-100 px-3 py-1 rounded-full my-1">Feed = 1.300 Tph</span>
+                            <div class="h-5 w-0.5 bg-red-600"></div>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Grizzly & Hammer Breaking -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center my-2">
+                        <div class="text-center md:text-right text-xs font-semibold text-slate-500">
+                            Pemisahan Tahap-1
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <div class="bg-navy-900 text-white border-2 border-red-600 px-8 py-4 rounded-2xl shadow-md text-center w-full max-w-xs">
+                                <span class="text-lg font-extrabold">Grizzly</span>
+                                <span class="block text-xs text-slate-300 mt-0.5">Penyaringan Bongkahan Besar</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-start gap-2">
+                            <span class="text-xs font-bold text-red-600 whitespace-nowrap">Over Size →</span>
+                            <div class="bg-white border-2 border-red-600 px-4 py-3 rounded-xl shadow-sm text-center">
+                                <span class="font-bold text-navy-900 text-sm block">Hammer Breaking</span>
+                                <span class="text-[11px] text-amber-600 font-semibold">↺ Pengulangan 1 ke Feed</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connector 1 -->
+                    <div class="flex flex-col items-center my-2">
+                        <div class="h-4 w-0.5 bg-red-600"></div>
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full my-1">Under Size &lt; 460 mm = 1.200 Tph</span>
+                        <div class="h-4 w-0.5 bg-red-600"></div>
+                    </div>
+
+                    <!-- Step 2: Primary Crushing & Vibrating Screen-1 -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center my-2">
+                        <div class="text-center md:text-right text-xs font-semibold text-slate-500">
+                            Pemecahan Tahap-1 &<br>Pemisahan Tahap-2
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <div class="bg-white border-2 border-red-600 px-6 py-3.5 rounded-2xl shadow-md text-center w-full max-w-xs">
+                                <span class="inline-block w-6 h-6 rounded bg-red-600 text-white text-xs font-bold leading-6 mb-1">1</span>
+                                <span class="block font-extrabold text-navy-900 text-base">Primary Crushing</span>
+                                <span class="block text-xs text-slate-500">Pemecahan Batu 1</span>
+                            </div>
+                            <div class="h-4 w-0.5 bg-red-600"></div>
+                            <div class="bg-navy-900 text-white border-2 border-red-600 px-6 py-3.5 rounded-2xl shadow-md text-center w-full max-w-xs">
+                                <span class="block font-extrabold text-base">Vibrating Screen-1</span>
+                                <span class="block text-xs text-slate-300">Ayakan Getar Tahap 1</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-start">
+                            <div class="bg-amber-50 border border-amber-300 px-4 py-3 rounded-xl text-xs">
+                                <span class="font-bold text-red-600 block">Over Size (&gt; 150 mm)</span>
+                                <span class="text-slate-700">↺ Pengulangan 2 kembali sebelum Primary Crushing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connector 2 -->
+                    <div class="flex flex-col items-center my-2">
+                        <div class="h-4 w-0.5 bg-red-600"></div>
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full my-1">Under Size &lt; 150 mm = 1.200 Tph</span>
+                        <div class="h-4 w-0.5 bg-red-600"></div>
+                    </div>
+
+                    <!-- Step 3: Secondary Crushing & Vibrating Screen-2 -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center my-2">
+                        <div class="text-center md:text-right text-xs font-semibold text-slate-500">
+                            Pemecahan Tahap-2 &<br>Penyaringan Akhir
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <div class="bg-white border-2 border-red-600 px-6 py-3.5 rounded-2xl shadow-md text-center w-full max-w-xs">
+                                <span class="inline-block w-6 h-6 rounded bg-red-600 text-white text-xs font-bold leading-6 mb-1">2</span>
+                                <span class="block font-extrabold text-navy-900 text-base">Secondary Crushing</span>
+                                <span class="block text-xs text-slate-500">Pemecahan Batu 2</span>
+                            </div>
+                            <div class="h-4 w-0.5 bg-red-600"></div>
+                            <div class="bg-navy-900 text-white border-2 border-red-600 px-6 py-3.5 rounded-2xl shadow-md text-center w-full max-w-xs">
+                                <span class="block font-extrabold text-base">Vibrating Screen-2</span>
+                                <span class="block text-xs text-slate-300">Ayakan Getar Akhir</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-start">
+                            <div class="bg-amber-50 border border-amber-300 px-4 py-3 rounded-xl text-xs">
+                                <span class="font-bold text-red-600 block">Over Size (&gt; 50 mm)</span>
+                                <span class="text-slate-700">↺ Pengulangan 3 kembali sebelum Secondary Crushing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Final Product -->
+                    <div class="flex flex-col items-center mt-2">
+                        <div class="h-4 w-0.5 bg-red-600"></div>
+                        <span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full my-1">Under Size ≤ 50 mm = 1.200 Tph</span>
+                        <div class="h-4 w-0.5 bg-red-600"></div>
+                        <div class="bg-gradient-to-r from-emerald-600 to-teal-700 text-white px-8 py-4 rounded-2xl shadow-lg text-center w-full max-w-sm border-2 border-white">
+                            <span class="text-xs uppercase tracking-wider text-emerald-100 font-semibold block">Produk Akhir Siap Jual (Recovery 97,5%)</span>
+                            <span class="text-lg font-extrabold">Cleaned / Readymade Batubara</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. STOCKPILE GOOGLE MAPS -->
+    <!-- ===================================================================== -->
+    <section id="stockpile" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Menu 09 • Lokasi Operasional & Kantor</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Peta Lokasi Stockpile & Terminal Khusus</h2>
+                <p class="text-slate-600 mt-2 max-w-3xl">Akses navigasi langsung menuju lokasi Stockpile / Pelabuhan Khusus Batubara di Desa Satui Barat, Kabupaten Tanah Bumbu serta Kantor Pusat Banjarmasin.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Location Selector & Info -->
+                <div class="lg:col-span-4 flex flex-col justify-between space-y-4">
+                    <div class="space-y-4">
+                        <!-- Card Site Satui -->
+                        <div onclick="setMapLocation('satui')" id="loc-card-satui" class="cursor-pointer bg-white p-5 rounded-2xl border-2 border-amber-500 shadow-md transition">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="px-2.5 py-1 bg-amber-100 text-amber-800 text-xs font-bold rounded-full">SITE STOCKPILE & JETTY</span>
+                                <i class="fas fa-map-pin text-amber-600"></i>
+                            </div>
+                            <h3 class="font-bold text-navy-900 text-base">Terminal Khusus & Stockpile Satui</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                <strong>6FJ2+2H7</strong>, Satui Barat, Satui, Tanah Bumbu Regency, South Kalimantan 72276
+                            </p>
+                            <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+                                <span class="text-slate-500">Pelabuhan Khusus Batubara</span>
+                                <a href="https://www.google.com/maps/search/?api=1&query=6FJ2%2B2H7%2C+Satui+Barat%2C+Satui%2C+Tanah+Bumbu+Regency%2C+South+Kalimantan+72276" target="_blank" class="text-amber-600 font-bold hover:underline">
+                                    Buka di Google Maps <i class="fas fa-external-link-alt ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card Kantor Banjarmasin -->
+                        <div onclick="setMapLocation('banjarmasin')" id="loc-card-banjarmasin" class="cursor-pointer bg-white p-5 rounded-2xl border border-slate-200 hover:border-navy-900 shadow-sm transition">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="px-2.5 py-1 bg-navy-900 text-white text-xs font-bold rounded-full">KANTOR PUSAT</span>
+                                <i class="fas fa-building text-navy-900"></i>
+                            </div>
+                            <h3 class="font-bold text-navy-900 text-base">Head Office Banjarmasin</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                Awang Mandiri Permai IV Jalur II A No. 77, Kel. Surgi Mufti, Kec. Banjarmasin Utara, Kalimantan Selatan.
+                            </p>
+                            <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+                                <span class="text-slate-500">Administrasi & Direksi</span>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Surgi+Mufti+Banjarmasin+Utara+Kalimantan+Selatan" target="_blank" class="text-navy-900 font-bold hover:underline">
+                                    Buka di Google Maps <i class="fas fa-external-link-alt ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Copy Address Helper -->
+                    <div class="bg-navy-900 text-white p-4 rounded-2xl flex items-center justify-between">
+                        <div class="text-xs">
+                            <span class="text-slate-400 block">Salin Alamat Lengkap:</span>
+                            <span id="selected-address-text" class="font-semibold">6FJ2+2H7, Satui Barat, Satui, Tanah Bumbu Regency, South Kalimantan 72276</span>
+                        </div>
+                        <button onclick="copySelectedAddress()" class="px-3 py-2 bg-amber-500 hover:bg-amber-600 text-navy-900 rounded-xl text-xs font-bold transition">
+                            <i class="fas fa-copy mr-1"></i> <span id="copy-btn-label">Salin</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Embedded Google Map Iframe -->
+                <div class="lg:col-span-8 bg-white p-2 rounded-2xl border border-slate-200 shadow-sm min-h-[380px] flex flex-col">
+                    <iframe 
+                        id="google-map-iframe"
+                        class="w-full h-full min-h-[380px] rounded-xl border-0"
+                        loading="lazy" 
+                        allowfullscreen 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://maps.google.com/maps?q=6FJ2%2B2H7%2C%20Satui%20Barat%2C%20Satui%2C%20Tanah%20Bumbu%20Regency%2C%20South%20Kalimantan%2072276&t=k&z=16&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-900 text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-white overflow-hidden flex items-center justify-center shrink-0 shadow">
+                            <img src="ptbaharialamceria.jpg" alt="Logo PT. Bahari Alam Ceria Banjarmasin" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <svg viewBox="0 0 200 200" class="w-full h-full hidden">
+                                <defs>
+                                    <path id="footerTopArc" d="M 24,100 A 76,76 0 1,1 176,100" />
+                                    <path id="footerBottomArc" d="M 22,102 A 78,78 0 0,0 178,102" />
+                                </defs>
+                                <circle cx="100" cy="100" r="95" fill="#ffffff" stroke="#000000" stroke-width="5"/>
+                                <circle cx="100" cy="100" r="61" fill="none" stroke="#000000" stroke-width="3"/>
+                                <text fill="#1e1b7a" font-family="Arial, sans-serif" font-weight="900" font-size="18.5" letter-spacing="1.2">
+                                    <textPath href="#footerTopArc" startOffset="50%" text-anchor="middle">PT. BAHARI ALAM CERIA</textPath>
+                                </text>
+                                <text fill="#1e1b7a" font-family="Arial, sans-serif" font-weight="900" font-size="17" letter-spacing="1.5">
+                                    <textPath href="#footerBottomArc" startOffset="50%" text-anchor="middle">★ BANJAR MASIN ★</textPath>
+                                </text>
+                                <circle cx="100" cy="48" r="8" fill="none" stroke="#dc2626" stroke-width="5"/>
+                                <path d="M100 56 V144 M72 74 H128 M58 116 C58 148, 142 148, 142 116" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+                                <polygon points="50,124 58,110 68,122" fill="#dc2626"/>
+                                <polygon points="150,124 142,110 132,122" fill="#dc2626"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="block text-base font-extrabold text-white">PT. BAHARI ALAM CERIA</span>
+                            <span class="block text-xs text-amber-400">Banjarmasin • Kalimantan Selatan</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Perusahaan pertambangan batubara, pengolahan, dan pengelola Terminal Khusus Untuk Kepentingan Umum yang mengedepankan keselamatan kerja (K3) dan kelestarian lingkungan (UKL-UPL).
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3">Navigasi Utama</h4>
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <a href="#struktur" class="hover:text-amber-400 transition">1. Struktur & Organisasi</a>
+                        <a href="#legalitas" class="hover:text-amber-400 transition">6. Legalitas</a>
+                        <a href="#ukl-upl" class="hover:text-amber-400 transition">2. UKL-UPL</a>
+                        <a href="#dokumentasi" class="hover:text-amber-400 transition">7. Dokumentasi</a>
+                        <a href="#tata-kerja" class="hover:text-amber-400 transition">3. Pola & Tata Kerja</a>
+                        <a href="#pengolahan" class="hover:text-amber-400 transition">8. Pengolahan Batubara</a>
+                        <a href="#peralatan" class="hover:text-amber-400 transition">4. Peralatan</a>
+                        <a href="#stockpile" class="hover:text-amber-400 transition">9. Stockpile Maps</a>
+                        <a href="#kerjasama" class="hover:text-amber-400 transition">5. Kerjasama</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3">Alamat & Lokasi Operasional</h4>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><i class="fas fa-building text-amber-500 mr-2"></i> Awang Mandiri Permai IV Jalur II A No. 77 Surgi Mufti, Banjarmasin Utara</li>
+                        <li><i class="fas fa-anchor text-amber-500 mr-2"></i> Terminal Khusus: 6FJ2+2H7, Satui Barat, Satui, Tanah Bumbu Regency, South Kalimantan 72276</li>
+                        <li><i class="fas fa-file-alt text-amber-500 mr-2"></i> NPWP: 089.995.1-731.000</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
+                <p>&copy; 2026 PT. Bahari Alam Ceria. Hak Cipta Dilindungi Undang-Undang.</p>
+                <p class="mt-2 sm:mt-0">Terminal Khusus Untuk Kepentingan Umum — Satui, Kalimantan Selatan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Toggle Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Switch Tabs in Section 1 (Struktur & Organisasi)
+        function switchStrukturTab(tabId) {
+            // Hide all contents
+            document.querySelectorAll('.struktur-content').forEach(el => {
+                el.classList.add('hidden');
+            });
+            // Reset all tab buttons
+            document.querySelectorAll('.struktur-tab').forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('text-slate-500');
+            });
+            // Show selected content
+            document.getElementById(tabId).classList.remove('hidden');
+            // Highlight active button
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.classList.add('tab-active');
+            activeBtn.classList.remove('text-slate-500');
+        }
+
+        // Switch Google Maps Location (Stockpile Satui vs Head Office Banjarmasin)
+        function setMapLocation(loc) {
+            const iframe = document.getElementById('google-map-iframe');
+            const cardSatui = document.getElementById('loc-card-satui');
+            const cardBjm = document.getElementById('loc-card-banjarmasin');
+            const addrText = document.getElementById('selected-address-text');
+
+            if (loc === 'satui') {
+                iframe.src = "https://maps.google.com/maps?q=6FJ2%2B2H7%2C%20Satui%20Barat%2C%20Satui%2C%20Tanah%20Bumbu%20Regency%2C%20South%20Kalimantan%2072276&t=k&z=16&ie=UTF8&iwloc=&output=embed";
+                cardSatui.classList.add('border-2', 'border-amber-500', 'shadow-md');
+                cardSatui.classList.remove('border', 'border-slate-200');
+                cardBjm.classList.remove('border-2', 'border-amber-500', 'shadow-md');
+                cardBjm.classList.add('border', 'border-slate-200');
+                addrText.textContent = "6FJ2+2H7, Satui Barat, Satui, Tanah Bumbu Regency, South Kalimantan 72276";
+            } else {
+                iframe.src = "https://maps.google.com/maps?q=Surgi%20Mufti,%20Banjarmasin%20Utara,%20Kalimantan%20Selatan&t=m&z=15&ie=UTF8&iwloc=&output=embed";
+                cardBjm.classList.add('border-2', 'border-amber-500', 'shadow-md');
+                cardBjm.classList.remove('border', 'border-slate-200');
+                cardSatui.classList.remove('border-2', 'border-amber-500', 'shadow-md');
+                cardSatui.classList.add('border', 'border-slate-200');
+                addrText.textContent = "Awang Mandiri Permai IV Jalur II A No. 77 Surgi Mufti, Banjarmasin Utara";
+            }
+        }
+
+        // Copy Address to Clipboard using execCommand fallback
+        function copySelectedAddress() {
+            const textToCopy = document.getElementById('selected-address-text').textContent;
+            const tempInput = document.createElement('textarea');
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                const btnLabel = document.getElementById('copy-btn-label');
+                btnLabel.textContent = 'Tersalin!';
+                setTimeout(() => {
+                    btnLabel.textContent = 'Salin';
+                }, 2000);
+            } catch (err) {
+                console.error('Gagal menyalin teks', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Form Kerjasama Submission Handler
+        document.getElementById('kerjasama-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const feedback = document.getElementById('form-feedback');
+            feedback.classList.remove('hidden');
+            this.reset();
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 6000);
+        });
+
+        // Filter Kategori Dokumentasi
+        function filterDocs(category) {
+            const cards = document.querySelectorAll('.doc-card');
+            const buttons = document.querySelectorAll('.doc-filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+            });
+
+            const activeBtn = document.getElementById('doc-filter-' + category);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-navy-900', 'text-white');
+                activeBtn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+            }
+
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // Lightbox Modal Dokumentasi
+        function openDocModal(title, desc, imgSrc) {
+            const modal = document.getElementById('doc-lightbox-modal');
+            document.getElementById('doc-modal-title').textContent = title;
+            document.getElementById('doc-modal-desc').textContent = desc;
+            const imgEl = document.getElementById('doc-modal-img');
+            imgEl.src = imgSrc;
+            imgEl.onerror = function() {
+                this.src = 'https://placehold.co/800x500/0f294a/f59e0b?text=' + encodeURIComponent(title);
+            };
+            modal.classList.remove('hidden');
+        }
+
+        function closeDocModal(event) {
+            if (!event || event.target.id === 'doc-lightbox-modal') {
+                document.getElementById('doc-lightbox-modal').classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
